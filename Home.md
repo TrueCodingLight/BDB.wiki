@@ -1,0 +1,1 @@
+Welcome to the BDB wiki! I am pleased to tell everyone working with us that we are getting a great start off! We are starting to progress on the website and are excited to announce the fact that we are finally staying on task almost all the time and are communicating well. 
